@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-1918: Test Suite
+import "../clc_1918.zk"
+
+fn test_run():
+    res := counter_update_1918(10, 5)
+    if res != 15 + 1918: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-1918!")

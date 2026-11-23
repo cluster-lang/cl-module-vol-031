@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-2733: Test Suite
+import "../clc_2733.zk"
+
+fn test_run():
+    res := counter_update_2733(10, 5)
+    if res != 15 + 2733: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-2733!")

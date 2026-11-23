@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-1197: Test Suite
+import "../clc_1197.zk"
+
+fn test_run():
+    res := counter_update_1197(10, 5)
+    if res != 15 + 1197: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-1197!")

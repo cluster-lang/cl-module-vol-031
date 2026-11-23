@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-3504: Test Suite
+import "../clc_3504.zk"
+
+fn test_run():
+    res := counter_update_3504(10, 5)
+    if res != 15 + 3504: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-3504!")

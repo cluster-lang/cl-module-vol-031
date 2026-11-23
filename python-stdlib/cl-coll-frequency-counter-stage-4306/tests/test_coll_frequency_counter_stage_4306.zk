@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-4306: Test Suite
+import "../clc_4306.zk"
+
+fn test_run():
+    res := counter_update_4306(10, 5)
+    if res != 15 + 4306: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-4306!")

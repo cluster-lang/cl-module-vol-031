@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-4080: Test Suite
+import "../clc_4080.zk"
+
+fn test_run():
+    res := counter_update_4080(10, 5)
+    if res != 15 + 4080: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-4080!")

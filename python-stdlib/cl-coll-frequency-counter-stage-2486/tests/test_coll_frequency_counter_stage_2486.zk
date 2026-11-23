@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-2486: Test Suite
+import "../clc_2486.zk"
+
+fn test_run():
+    res := counter_update_2486(10, 5)
+    if res != 15 + 2486: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-2486!")

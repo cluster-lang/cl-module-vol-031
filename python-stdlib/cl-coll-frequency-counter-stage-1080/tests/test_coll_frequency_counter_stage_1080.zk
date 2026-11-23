@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-1080: Test Suite
+import "../clc_1080.zk"
+
+fn test_run():
+    res := counter_update_1080(10, 5)
+    if res != 15 + 1080: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-1080!")

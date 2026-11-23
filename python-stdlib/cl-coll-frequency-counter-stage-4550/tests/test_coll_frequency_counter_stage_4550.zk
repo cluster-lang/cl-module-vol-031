@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-4550: Test Suite
+import "../clc_4550.zk"
+
+fn test_run():
+    res := counter_update_4550(10, 5)
+    if res != 15 + 4550: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-4550!")

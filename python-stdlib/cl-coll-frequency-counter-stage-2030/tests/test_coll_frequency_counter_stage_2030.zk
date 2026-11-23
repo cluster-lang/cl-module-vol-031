@@ -1,0 +1,10 @@
+// cl-coll-frequency-counter-stage-2030: Test Suite
+import "../clc_2030.zk"
+
+fn test_run():
+    res := counter_update_2030(10, 5)
+    if res != 15 + 2030: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-coll-frequency-counter-stage-2030!")
